@@ -46,6 +46,7 @@
     },
     "config": {
         "audit": {
+            "block-insecure": true,
             "ignore": {
                 "GHSA-78fx-h6xr-vch4": "Affected component is not in use"
             }
